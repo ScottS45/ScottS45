@@ -122,7 +122,9 @@ I built Scott&rsquo;s Launcher to give you more control over Android Home while 
 <tr>
 <td>
   <strong><a href="https://github.com/ScottS45/scotts-launcher">Scott&rsquo;s Launcher repository</a></strong><br>
-  <a href="https://www.sheenconsulting.com/scotts-launcher.html">Official product website</a>
+  <a href="https://www.sheenconsulting.com/scotts-launcher.html">Official product website</a><br><br>
+  <strong>Stack</strong> Kotlin, XML resources, Android SDK, Gradle, ADB<br>
+  <strong>AI-assisted development</strong> Codex, Gemini, Claude
 </td>
 <td><img src="https://raw.githubusercontent.com/ScottS45/scotts-launcher/main/launcher-tilted.png" width="135" alt="Tilted previews of Scott&rsquo;s Launcher Home and app drawer"></td>
 </tr>
