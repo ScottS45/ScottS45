@@ -111,3 +111,19 @@ I provide software development and consulting through **Sheen Consulting Interna
   <strong>Clarion experience from CPD to today.</strong><br>
   Building new systems — and keeping proven systems moving forward.
 </p>
+
+---
+
+## Scott&rsquo;s Launcher for Android
+
+I built Scott&rsquo;s Launcher to give you more control over Android Home while keeping memory use low. Set your own gestures, organize the app drawer, and switch between saved layouts.
+
+<table>
+<tr>
+<td>
+  <strong><a href="https://github.com/ScottS45/scotts-launcher">Scott&rsquo;s Launcher repository</a></strong><br>
+  <a href="https://www.sheenconsulting.com/scotts-launcher.html">Official product website</a>
+</td>
+<td><img src="https://raw.githubusercontent.com/ScottS45/scotts-launcher/main/launcher-tilted.png" width="135" alt="Tilted previews of Scott&rsquo;s Launcher Home and app drawer"></td>
+</tr>
+</table>
