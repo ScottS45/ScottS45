@@ -132,14 +132,17 @@ I built Scott&rsquo;s Launcher to give you more control over Android Home while 
 
 ## Mouse Setup for Windows
 
-I built Mouse Setup to remap my mouse buttons and find my pointer across four monitors. The tray app used about 1.9 MiB of RAM in my testing.
+I couldn’t get my mouse buttons set up the way I wanted with Logitech’s software, so I switched to a separate mouse utility. That worked fine — until I finally got tired of losing track of the cursor across my four monitors of different sizes and decided it was time to do something about it.
+
+Built in C with Win32. The tray app used about 1.9 MiB of RAM in my testing.
 
 <table>
 <tr>
 <td>
   <strong><a href="https://github.com/ScottS45/mouse-setup">Mouse Setup repository</a></strong><br>
   <a href="https://github.com/ScottS45/mouse-setup/releases/latest">Download for Windows</a><br>
-  <a href="https://www.sheenconsulting.com/mouse-setup.html">Official product website</a>
+  <a href="https://www.sheenconsulting.com/mouse-setup.html">Official product website</a><br>
+  <a href="https://github.com/topics/c"><code>C</code></a> <a href="https://github.com/topics/win32"><code>Win32</code></a> <a href="https://github.com/topics/windows"><code>Windows</code></a> <a href="https://github.com/topics/mouse-remapping"><code>Mouse remapping</code></a> <a href="https://github.com/topics/system-tray"><code>System tray</code></a> <a href="https://github.com/topics/cursor-highlighter"><code>Cursor highlighter</code></a>
 </td>
 <td><img src="https://raw.githubusercontent.com/ScottS45/mouse-setup/main/mouse-setup-settings.webp" width="135" alt="Mouse Setup settings for buttons, scrolling, and pointer highlights"></td>
 </tr>
