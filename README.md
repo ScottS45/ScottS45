@@ -140,7 +140,6 @@ The tray app used about 1.9 MiB of RAM in my testing.
 <tr>
 <td>
   <strong><a href="https://github.com/ScottS45/mouse-setup">Mouse Setup repository</a></strong><br>
-  Built in C with Win32<br>
   <a href="https://github.com/ScottS45/mouse-setup/releases/latest">Download for Windows</a><br>
   <a href="https://www.sheenconsulting.com/mouse-setup.html">Official product website</a><br>
   <a href="https://github.com/topics/c"><code>C</code></a> <a href="https://github.com/topics/win32"><code>Win32</code></a> <a href="https://github.com/topics/windows"><code>Windows</code></a> <a href="https://github.com/topics/mouse-remapping"><code>Mouse remapping</code></a> <a href="https://github.com/topics/system-tray"><code>System tray</code></a> <a href="https://github.com/topics/cursor-highlighter"><code>Cursor highlighter</code></a>
