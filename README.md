@@ -127,23 +127,3 @@ I built Scott&rsquo;s Launcher to give you more control over Android Home while 
 <td><img src="https://raw.githubusercontent.com/ScottS45/scotts-launcher/main/launcher-tilted.png" width="135" alt="Tilted previews of Scott&rsquo;s Launcher Home and app drawer"></td>
 </tr>
 </table>
-
----
-
-## Mouse Setup for Windows
-
-I couldn’t get my mouse buttons set up the way I wanted with Logitech’s software, so I switched to a separate mouse utility. That worked fine — until I finally got tired of losing track of the cursor across my four monitors of different sizes and decided it was time to do something about it.
-
-The tray app used about 1.9 MiB of RAM in my testing.
-
-<table>
-<tr>
-<td>
-  <strong><a href="https://github.com/ScottS45/mouse-setup">Mouse Setup repository</a></strong><br>
-  <a href="https://github.com/ScottS45/mouse-setup/releases/latest">Download for Windows</a><br>
-  <a href="https://www.sheenconsulting.com/mouse-setup.html">Official product website</a><br>
-  <a href="https://github.com/topics/c"><code>C</code></a> <a href="https://github.com/topics/win32"><code>Win32</code></a> <a href="https://github.com/topics/windows"><code>Windows</code></a> <a href="https://github.com/topics/mouse-remapping"><code>Mouse remapping</code></a> <a href="https://github.com/topics/system-tray"><code>System tray</code></a> <a href="https://github.com/topics/cursor-highlighter"><code>Cursor highlighter</code></a>
-</td>
-<td><img src="https://raw.githubusercontent.com/ScottS45/mouse-setup/main/mouse-setup-settings.webp" width="135" alt="Mouse Setup settings for buttons, scrolling, and pointer highlights"></td>
-</tr>
-</table>
