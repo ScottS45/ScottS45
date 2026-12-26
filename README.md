@@ -127,5 +127,3 @@ I built Scott&rsquo;s Launcher to give you more control over Android Home while 
 <td><img src="https://raw.githubusercontent.com/ScottS45/scotts-launcher/main/launcher-tilted.png" width="135" alt="Tilted previews of Scott&rsquo;s Launcher Home and app drawer"></td>
 </tr>
 </table>
-
-<p align="right"><sub><a href="https://github.com/ScottS45/scotts-launcher">🟢 AI-assisted development</a></sub></p>
