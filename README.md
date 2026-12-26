@@ -127,3 +127,20 @@ I built Scott&rsquo;s Launcher to give you more control over Android Home while 
 <td><img src="https://raw.githubusercontent.com/ScottS45/scotts-launcher/main/launcher-tilted.png" width="135" alt="Tilted previews of Scott&rsquo;s Launcher Home and app drawer"></td>
 </tr>
 </table>
+
+---
+
+## Mouse Setup for Windows
+
+I built Mouse Setup to remap my mouse buttons and find my pointer across four monitors. The tray app used about 1.9 MiB of RAM in my testing.
+
+<table>
+<tr>
+<td>
+  <strong><a href="https://github.com/ScottS45/mouse-setup">Mouse Setup repository</a></strong><br>
+  <a href="https://github.com/ScottS45/mouse-setup/releases/latest">Download for Windows</a><br>
+  <a href="https://www.sheenconsulting.com/mouse-setup.html">Official product website</a>
+</td>
+<td><img src="https://raw.githubusercontent.com/ScottS45/mouse-setup/main/mouse-setup-settings.webp" width="135" alt="Mouse Setup settings for buttons, scrolling, and pointer highlights"></td>
+</tr>
+</table>
